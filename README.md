@@ -1,5 +1,7 @@
 # store-app-agent
 
+![store-app-agent](store-agent.png)
+
 End-to-end agent for submitting apps to the Apple App Store and Google Play Store. Handles the full lifecycle from binary to live — with human-in-the-loop checkpoints at exactly the right friction points.
 
 ## What it does
